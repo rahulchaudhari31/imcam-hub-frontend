@@ -37,6 +37,30 @@ export default function Footer() {
               <p className="text-white/80 text-sm tracking-wide leading-relaxed mb-5 max-w-[280px]">
                 Structured case management. Powered by smart automation.
               </p>
+              <div className="flex items-center gap-3" aria-label="Social media">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61596390786671"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit ImCam Hub on Facebook"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/70 transition-all hover:border-blue hover:bg-blue hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue focus-visible:ring-offset-2 focus-visible:ring-offset-navy"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.5 1.6-1.5h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4Z" />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/imcamhub/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit ImCam Hub on LinkedIn"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/70 transition-all hover:border-blue hover:bg-blue hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue focus-visible:ring-offset-2 focus-visible:ring-offset-navy"
+                >
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                    <path d="M5.2 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3.5 9h3.4v11.5H3.5V9Zm5.5 0h3.2v1.6h.1A3.5 3.5 0 0 1 15.5 8c3.5 0 4.1 2.3 4.1 5.2v7.3h-3.4V14c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3v6.6H9V9Z" />
+                  </svg>
+                </a>
+              </div>
             </div>
 
             <div className="lg:col-span-3">
